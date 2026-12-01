@@ -19,7 +19,7 @@ gpio.config({
 local function toggleR()
 	ledStateR = 1 - ledStateR
 	ledStateG = 1 - ledStateG
-	ledStateR = 1 - ledStateB
+	ledStateB = 1 - ledStateB
 	gpio.write(ledPinR, ledStateR)
 	gpio.write(ledPinG, ledStateG)
 	gpio.write(ledPinB, ledStateB)
